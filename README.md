@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hannah Min
 
-<!--
-**minhannah1886-coder/minhannah1886-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Environmental Science | Bioinformatics | Biogeochemistry
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an M.S. Environmental Science student at Florida Gulf Coast University with a background in environmental research, organic geochemistry, microbial ecology, and scientific data analysis. 
+My research interests focus on integrating environmental chemistry, molecular biology, and computational approaches to understand aquatic ecosystems.
+
+## Education
+- M.S. Environmental Science - Florida Gulf Coast University (In Progress)
+- B.S. Environmental Studies - University of Kansas (2023)
+
+## Research Experience
+- Environmental Microbiology Research - Florida Gulf Coast University
+- Ecofluids Laboratory - University of Kansas
+
+## Research Interests
+
+- Environmental Bioinformatics
+- Computational Biogeochemistry
+- Microbial Ecology
+- Environmental Chemistry
+- Harmful Algal Blooms
+- Scientific Data Analysis
+
+## Technical Skills
+
+- R Programming
+- Statistical Analysis
+- Scientific Data Visualization
+- Environmental Water-Quality Analysis
+- Microbial Community Analysis
+- DNA Amplicon Sequencing Data Analysis
+- ArcGIS Pro
+
+## Current Research
+
+Monitoring of Microcystis Bloom Dynamics and Water-Quality Drivers at the Franklin Lock and Dam (S-79), Caloosahatchee River, Florida.
+
+## Currently Developing
+
+- Python for Scientific Computing
+- Bioinformatics Workflows
+- Computational Chemistry
+- Reproducible Research Pipelines
